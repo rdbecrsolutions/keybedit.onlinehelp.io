@@ -1,7 +1,7 @@
 "use strict";
 
 const topics = Array.from(document.querySelectorAll(".topic"));
-const links = Array.from(document.querySelectorAll(".sidebar nav a"));
+const links = Array.from(document.querySelectorAll('.sidebar nav[aria-label="Argomenti"] a'));
 const search = document.querySelector("#cerca");
 const status = document.querySelector("#risultati");
 const noResults = document.querySelector(".no-results");
